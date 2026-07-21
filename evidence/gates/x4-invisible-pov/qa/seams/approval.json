@@ -1,0 +1,8 @@
+{
+  "status": "approved",
+  "reviewedAt": "2026-07-21T16:53:57.438Z",
+  "reviewer": "wave10-x4-invisible-pov",
+  "seamCount": 6,
+  "video": "../../out/x4-invisible-pov/assembly.mp4",
+  "notes": "EN 重做逐条 Read 6 缝: 均干净硬切,无跳帧/闪帧/主体错位。cover 镜(s61/s82/s01/s91)满幅居中裁切主体保留;blur-pad 镜(s15/s85/s73)源模糊填充无黑边,完整保留 App UI/追踪框/构图。唯一中文烧字为 s15(seam1-2,库内无合规替代,已 openIssues 记名);s85 App UI/s73 追踪框均英文/无字。fit 过渡 cover<->blur-pad 为预期换幅无违和。"
+}

@@ -1,0 +1,18 @@
+.DS_Store
+node_modules/
+__pycache__/
+.codex_tmp/
+
+# 每条视频的产物目录整体不入库（含版权素材、渲染中间产物）
+jobs/*
+
+# 新增素材库目录，含版权带货素材，绝不入库
+libraries/*
+
+# smoke / 临时交付
+out/
+reports/
+
+# 系统日志
+npm-debug.log*
+console/logs/

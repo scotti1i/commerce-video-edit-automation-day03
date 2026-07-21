@@ -1,0 +1,189 @@
+{
+  "batchId": "acceptance-2x2",
+  "mode": "run",
+  "concurrency": 2,
+  "steps": [
+    "vo:build",
+    "captions:vo",
+    "derive:assembly",
+    "assembly:render",
+    "qa:seams"
+  ],
+  "generatedAt": "2026-07-21T11:55:21.509Z",
+  "summary": {
+    "total": 4,
+    "done": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  "jobs": [
+    {
+      "job": "jobs/dyson-heat-pain",
+      "library": "libraries/dyson-airwrap",
+      "status": "done",
+      "attempts": 1,
+      "durationMs": 36999,
+      "failReason": null,
+      "log": "logs/dyson-heat-pain.log",
+      "steps": [
+        {
+          "step": "vo:build",
+          "via": "npm",
+          "code": 0,
+          "durationMs": 29667
+        },
+        {
+          "step": "captions:vo",
+          "via": "npm",
+          "code": 0,
+          "durationMs": 254
+        },
+        {
+          "step": "derive:assembly",
+          "via": "npm",
+          "code": 0,
+          "durationMs": 284
+        },
+        {
+          "step": "assembly:render",
+          "via": "npm",
+          "code": 0,
+          "durationMs": 3214
+        },
+        {
+          "step": "qa:seams",
+          "via": "npm",
+          "code": 0,
+          "durationMs": 3579
+        }
+      ],
+      "ran": true
+    },
+    {
+      "job": "jobs/dyson-id-tech",
+      "library": "libraries/dyson-airwrap",
+      "status": "done",
+      "attempts": 1,
+      "durationMs": 33905,
+      "failReason": null,
+      "log": "logs/dyson-id-tech.log",
+      "steps": [
+        {
+          "step": "vo:build",
+          "via": "npm",
+          "code": 0,
+          "durationMs": 26740
+        },
+        {
+          "step": "captions:vo",
+          "via": "npm",
+          "code": 0,
+          "durationMs": 250
+        },
+        {
+          "step": "derive:assembly",
+          "via": "npm",
+          "code": 0,
+          "durationMs": 266
+        },
+        {
+          "step": "assembly:render",
+          "via": "npm",
+          "code": 0,
+          "durationMs": 2988
+        },
+        {
+          "step": "qa:seams",
+          "via": "npm",
+          "code": 0,
+          "durationMs": 3661
+        }
+      ],
+      "ran": true
+    },
+    {
+      "job": "jobs/x4-invisible-pov",
+      "library": "libraries/insta360-x4",
+      "status": "done",
+      "attempts": 1,
+      "durationMs": 37020,
+      "failReason": null,
+      "log": "logs/x4-invisible-pov.log",
+      "steps": [
+        {
+          "step": "vo:build",
+          "via": "npm",
+          "code": 0,
+          "durationMs": 25487
+        },
+        {
+          "step": "captions:vo",
+          "via": "npm",
+          "code": 0,
+          "durationMs": 174
+        },
+        {
+          "step": "derive:assembly",
+          "via": "npm",
+          "code": 0,
+          "durationMs": 283
+        },
+        {
+          "step": "assembly:render",
+          "via": "npm",
+          "code": 0,
+          "durationMs": 7646
+        },
+        {
+          "step": "qa:seams",
+          "via": "npm",
+          "code": 0,
+          "durationMs": 3429
+        }
+      ],
+      "ran": true
+    },
+    {
+      "job": "jobs/x4-adventure-proof",
+      "library": "libraries/insta360-x4",
+      "status": "done",
+      "attempts": 1,
+      "durationMs": 32979,
+      "failReason": null,
+      "log": "logs/x4-adventure-proof.log",
+      "steps": [
+        {
+          "step": "vo:build",
+          "via": "npm",
+          "code": 0,
+          "durationMs": 22287
+        },
+        {
+          "step": "captions:vo",
+          "via": "npm",
+          "code": 0,
+          "durationMs": 218
+        },
+        {
+          "step": "derive:assembly",
+          "via": "npm",
+          "code": 0,
+          "durationMs": 315
+        },
+        {
+          "step": "assembly:render",
+          "via": "npm",
+          "code": 0,
+          "durationMs": 6432
+        },
+        {
+          "step": "qa:seams",
+          "via": "npm",
+          "code": 0,
+          "durationMs": 3727
+        }
+      ],
+      "ran": true
+    }
+  ]
+}

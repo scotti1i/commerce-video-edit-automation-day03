@@ -1,0 +1,44 @@
+{
+  "reviewer": "wave3-gate2",
+  "date": "2026-07-21",
+  "round": 2,
+  "perScene": [
+    {
+      "sceneId": "s1",
+      "verdict": "pass",
+      "note": "hook。s026 手持卷筒卷额前发→放下露脸颊波浪，产品动态特写+成型波浪 reveal，字面支撑『这个波浪卷是吹出来的』；非 logo/静帧开场、burn=false 合规进 hook。选段 [0,4.0]⊂usable[0,4.4]。"
+    },
+    {
+      "sceneId": "s2",
+      "verdict": "pass",
+      "note": "feature。s116 测试架铜色卷筒实拍：发丝被气流吸附→逐帧缠满卷筒，是『头发自己缠上去』的字面 Coanda 演示，全库最干净实拍。closeup/good/burn=false，选段 [0.5,5.5]⊂usable[0,6.267]。"
+    },
+    {
+      "sceneId": "s3",
+      "verdict": "pass",
+      "note": "feature。返修驳回成立——已独立抽帧核 s164 首帧确为满屏『airwrap/co-anda2x/dyson』品牌大卡+手持机身（会与字幕正面打架），app 界面 ~2.5s 才出现。改用 s169：~1.3s 造型后硬切手机 MyDyson app 倒计时 10→9（High/High），字面支撑『连 App、带着你卷』；画面干净无满屏品牌卡。burn=true 属 app UI 文本、role=feature 允许（非 hook/price），合规。选段 [0,3.267]=usable 全段。"
+    },
+    {
+      "sceneId": "s4",
+      "verdict": "pass",
+      "note": "feature。s155 卷筒配件对准机身顶部磁吸口装配大特写，铜色磁吸端子充满画面、暗场铜色科技质感，字面支撑『磁吸一碰就换』。虽仅示范单个卷筒（非三配件全展），但磁吸机制是台词承重点，不出戏。closeup/good/burn=false，选段 [0,4.0]⊂usable[0,4.1]。"
+    },
+    {
+      "sceneId": "s5",
+      "verdict": "pass",
+      "note": "proof。s171 全库唯一真·多模特蒙太奇（红发/卷发/直视微笑），电影感暗调=『被圈粉』奖项级氛围，最贴『多种发型成品混剪』。quality=usable 合法（仅 poor 禁用）。注：手持棒为艺术调色红蓝配色（非官方零售色），但此为 proof 情绪镜非『所见即所买』镜，Airwrap 家族轮廓可辨、hook/feature/price 均已展示真实铜黑机身，6s 快切不出戏；候选 s037/s033 单发型、s186 仅 1.9s，均弱于 s171。选段 [0,6.0]⊂usable[0,11.88]。"
+    },
+    {
+      "sceneId": "s6",
+      "verdict": "pass",
+      "note": "price。s091 俯拍打开的深蓝收纳盒，多支铜色卷筒+圆梳+机身整齐排列、手拿起机身——干净全家福，撑『整套价值感』。盒盖『dyson』为机身实体压印非烧入字幕，burn=false，price 段合规；正确避开 burn=true 的 s159。选段 [0.2,3.1]⊂usable[0,3.1]。"
+    },
+    {
+      "sceneId": "s7",
+      "verdict": "pass",
+      "note": "cta。s021 走『头顶卷筒造型→垂落螺旋卷成型→正脸自信定格』完整弧线，粉底与 hook(s026) 同视觉体系首尾呼应，产品在用+满意成品收束『这就是给你做的』。medium/good/burn=false，选段 [0,4.0]=usable[0,4]。"
+    }
+  ],
+  "conclusion": "pass",
+  "notes": "逐镜复核每镜选中 shot 的三张 index/frames + qa/match 证据帧，独立于匹配师用挑剔带货导演视角判『听到台词看到画面会不会出戏』：7/7 画面均字面支撑台词，无出戏。硬约束抽查全过——hook(s1/s026) 与 price(s6/s091) 均 hasBurnedText=false；s3(s169) burn=true 属 app UI 文本且 role=feature，合规；无 poor（s5/s171 为 usable，合法）；7 镜零复用（无最多复用 2 次/不相邻问题）；各选段均落 usableRange 内。无 shotId:null 缺口需复核 gapNote。s3 返修驳回 s164 的理由经独立抽帧核验成立（首帧满屏品牌大卡）。提示（不影响 gate2 判定）：VO 尚未生成，各 reason 中慢放估算为占位，实际 ≤1.15x 合同硬约束由渲染器在 EDL 阶段以真实 VO 时长强制兜底。"
+}

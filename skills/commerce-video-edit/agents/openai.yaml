@@ -1,0 +1,4 @@
+interface:
+  display_name: "带货成片工厂"
+  short_description: "脚本 + 产品素材库 → 逐镜匹配、缝点 QA、贴片卡、竖横版批量带货成片"
+  default_prompt: "请使用 $commerce-video-edit，按脚本给我的产品素材匹配镜头、配 VO 字幕、拼装并逐缝 QA，产出经过三 gate 复核的竖版带货成片。"

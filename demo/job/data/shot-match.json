@@ -1,0 +1,62 @@
+[
+  {
+    "sceneId": "s1",
+    "shotId": "demo-aurora-s01",
+    "inSec": 0.3,
+    "outSec": 5.7,
+    "reason": "hook 台词『买过五个就这个没换』要产品动态开场。s01 是杯体轮廓 + 极光辉光的竖版特写，前 3 秒内即完成产品动态、无烧字，满足钩子铁律。",
+    "candidates": [
+      { "shotId": "demo-aurora-s06", "rejected": "同为辉光竖版，但带向下指引更适合收尾 cta，不做钩子。" }
+    ]
+  },
+  {
+    "sceneId": "s2",
+    "shotId": "demo-aurora-s02",
+    "inSec": 0.3,
+    "outSec": 5.7,
+    "reason": "pain 台词『普通杯子热水到中午就温吞』要冷色暗调暗示热量流失。s02 是冷灰暗调 + 热气逸散示意，正对痛点。",
+    "candidates": [
+      { "shotId": "demo-aurora-s05", "rejected": "冰水场景偏 proof 语境，与『热水变凉』的痛点相反，留给 s5。" }
+    ]
+  },
+  {
+    "sceneId": "s3",
+    "shotId": "demo-aurora-s03",
+    "inSec": 0.3,
+    "outSec": 5.7,
+    "reason": "feature 台词『双层真空隔热』要结构示意。s03 是双层真空剖面参数字卡（横版 graphic，烧字『双层真空·12H恒温』），最直接展示隔热结构；横版素材落竖版画布由派生规则自动走 blur-pad 完整呈现，不裁掉字卡。",
+    "candidates": [
+      { "shotId": "demo-aurora-s01", "rejected": "杯体特写看不出内部双层结构，讲不清隔热机理。" }
+    ]
+  },
+  {
+    "sceneId": "s4",
+    "shotId": "demo-aurora-s04",
+    "inSec": 0.3,
+    "outSec": 5.7,
+    "reason": "feature 台词『磁吸盖单手一按就开』要杯盖开合特写。s04 是杯盖开合特写 + 顶部弧线指引，正对卖点。",
+    "candidates": [
+      { "shotId": "demo-aurora-s01", "rejected": "整杯特写没有突出杯盖，读不出磁吸开合动作。" }
+    ]
+  },
+  {
+    "sceneId": "s5",
+    "shotId": "demo-aurora-s05",
+    "inSec": 0.3,
+    "outSec": 5.7,
+    "reason": "proof 台词『冰水六小时外壁不渗水』要冰水零结露场景。s05 是冷蓝冰水场景 + 杯壁水珠划叉（零结露示意），正对实测证据。",
+    "candidates": [
+      { "shotId": "demo-aurora-s02", "rejected": "热气逸散暗调是痛点镜，与『冰水零结露』的证据语义相反。" }
+    ]
+  },
+  {
+    "sceneId": "s6",
+    "shotId": "demo-aurora-s06",
+    "inSec": 0.3,
+    "outSec": 5.7,
+    "reason": "cta 台词『链接放在下面』要收尾指引。s06 是辉光 + 向下箭头指引，天然承接『看下方链接』的收尾动作。",
+    "candidates": [
+      { "shotId": "demo-aurora-s01", "rejected": "开场辉光镜已用于 hook，收尾用带向下指引的 s06 更贴 cta。" }
+    ]
+  }
+]

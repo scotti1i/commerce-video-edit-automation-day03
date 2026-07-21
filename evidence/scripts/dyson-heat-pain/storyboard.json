@@ -1,0 +1,91 @@
+[
+  {
+    "sceneId": "s1",
+    "role": "hook",
+    "line": "I threw out my curling iron. For real.",
+    "visualBrief": "卷筒气流吸附头发瞬间的动态特写",
+    "constraints": {
+      "productVisible": true,
+      "preferShotType": ["closeup"],
+      "avoidShotIds": []
+    }
+  },
+  {
+    "sceneId": "s2",
+    "role": "pain",
+    "line": "Daily heat styling left my ends looking like straw.",
+    "visualBrief": "造型前发质状态或手持产品近景",
+    "constraints": {
+      "productVisible": false,
+      "preferShotType": ["medium", "closeup"],
+      "avoidShotIds": []
+    }
+  },
+  {
+    "sceneId": "s3",
+    "role": "feature",
+    "line": "This thing curls your hair with air, not heat.",
+    "visualBrief": "Coanda 卷发过程演示，头发被气流带起",
+    "constraints": {
+      "productVisible": true,
+      "preferShotType": ["closeup"],
+      "avoidShotIds": []
+    }
+  },
+  {
+    "sceneId": "s4",
+    "role": "feature",
+    "line": "It reads its own temperature, so it never crosses the damage line.",
+    "visualBrief": "机身或 LCD 屏特写",
+    "constraints": {
+      "productVisible": true,
+      "preferShotType": ["closeup"],
+      "avoidShotIds": []
+    }
+  },
+  {
+    "sceneId": "s5",
+    "role": "feature",
+    "line": "Start on damp hair. It dries and styles in one go.",
+    "visualBrief": "湿发使用演示",
+    "constraints": {
+      "productVisible": true,
+      "preferShotType": ["medium", "closeup"],
+      "avoidShotIds": []
+    }
+  },
+  {
+    "sceneId": "s6",
+    "role": "proof",
+    "line": "Hit the cold shot, and the curl holds till tomorrow.",
+    "visualBrief": "成型卷度展示或 Cold Shot 操作",
+    "constraints": {
+      "productVisible": false,
+      "preferShotType": ["medium", "closeup"],
+      "avoidShotIds": []
+    }
+  },
+  {
+    "sceneId": "s7",
+    "role": "price",
+    "line": "It's $649.99. Not cheap.",
+    "visualBrief": "产品全貌静展（禁烧字素材）",
+    "constraints": {
+      "productVisible": true,
+      "preferShotType": ["closeup", "medium"],
+      "requireNoBurnedText": true,
+      "avoidShotIds": []
+    }
+  },
+  {
+    "sceneId": "s8",
+    "role": "cta",
+    "line": "But if you heat-style every day, this is money spent on your hair. Your call.",
+    "visualBrief": "成品发型与产品同框收尾",
+    "constraints": {
+      "productVisible": true,
+      "preferShotType": ["medium"],
+      "avoidShotIds": []
+    }
+  }
+]

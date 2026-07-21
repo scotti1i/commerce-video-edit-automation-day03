@@ -1,0 +1,8 @@
+{
+  "status": "frames_approved_playback_pending",
+  "reviewedAt": "2026-07-21T16:59:01.155Z",
+  "reviewer": "wave10-x4-invisible-pov",
+  "frameCount": 10,
+  "fullPlayback": false,
+  "notes": "EN 重做逐帧验收(7+2帧 Read): 规格 1080x1920@30fps h264+aac 23.65s 全过。hook 双帧(0.8/1.6s)『That drone shot?\\nThere's no drone.』手动\\n断行干净;中段 s85(8.6s)英文 App UI『One clip becomes/five different angles.』无中文;s4(13.6s)『Runs, jumps, dives —\\nall smooth.』em-dash 收在行首上方不留孤立标点;emph 价格 s6(19.5s)『$499.99』暖玻璃 accent 上色、official 白字、单条一处;结尾 s7(22.6s)『this is the one.』直升机峡谷干净收尾。烧字残留仅 s15(4.5s『7200万像素』,库内无合规替代已 openIssues 记名);换镜 s85/s82/s73/s91 全无中文;s5(16.9s)保留青色 Deep Track 追踪框且无中文『深度追踪』。blur-pad 源模糊填充无黑边。fullPlayback=false(仅逐帧未整片盲播)。"
+}

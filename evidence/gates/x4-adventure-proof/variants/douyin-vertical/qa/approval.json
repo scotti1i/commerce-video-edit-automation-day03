@@ -1,0 +1,8 @@
+{
+  "status": "frames_approved_playback_pending",
+  "reviewedAt": "2026-07-21T16:51:26.091Z",
+  "reviewer": "wave10-x4-adventure-proof",
+  "frameCount": 5,
+  "fullPlayback": false,
+  "notes": "EN 重做逐帧验收 6 帧(0.9/3.2/9.0/12.4/18.9/22.2s)：(1)大字幕英文按词边界断行、无切词、em-dash 贴前词；(2)价格 emph『$499.99』上暖色 accent(warm-glass)命中；(3)中文烧字规避——s2/s3/s4 三镜已换干净镜(s94冲浪/s68单板/s93山地骑行)，逐帧确认无中文烧字残留；(4)hook 前3秒运动强开场(自由潜)、结尾 X4 实机 hero 清晰定格；(5)规格 1080x1920@30 h264+AAC 48k 立体声，实测 22.52s。缺口处理：全 6 镜均在 usableRange 内以 speed∈[0.881,1.0] 覆盖 VO，无 freeze/黑边/硬凑，无 shotId:null。fullPlayback=false(抽帧验收)。判定：通过。"
+}

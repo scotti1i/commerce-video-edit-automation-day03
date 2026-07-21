@@ -1,0 +1,91 @@
+{
+  "product": "Dyson Airwrap™ multi-styler and dryer",
+  "slug": "dyson-airwrap",
+  "brand": "Dyson",
+  "category": "personal-care-hair-styling",
+  "official_channels": {
+    "product_page": "https://www.dyson.com/hair-care/hair-stylers/airwrap",
+    "dam": "https://www.dyson.com/content/dam/dyson/video/",
+    "youtube": "https://www.youtube.com/@Dyson (channel_id UCiEDKBFjGOT-zdxU9RApxDA)"
+  },
+  "usage_note": "仅本地管线验证，版权归品牌，不入 git 不再分发",
+  "captured_date": "2026-07-21",
+  "source_method": "dyson.com 官方自托管 DAM 直链下载（无鉴权）；已跳过 ProRes 母版（体积过大）",
+  "totals": {
+    "clip_count": 7,
+    "total_duration_sec": 607.2,
+    "total_size_mb": 698.2
+  },
+  "downloaded_clips": [
+    {
+      "file": "raw/dyson-airwrap-r01.mp4",
+      "url": "https://www.dyson.com/content/dam/dyson/video/adm-video/newsroom/march-2022/1905_DYS_308c_HowTo_MermaidWaves_16x9_HD_UK_CLEAN_MASTER.mp4",
+      "title": "How To: Mermaid Waves — Dyson Airwrap multi-styler (2022 styling campaign, HD master)",
+      "channel": "dyson.com official DAM (content/dam/dyson/video)",
+      "duration_sec": 143.48,
+      "size_bytes": 94145011,
+      "resolution": "1920x1080",
+      "type": "styling how-to demo"
+    },
+    {
+      "file": "raw/dyson-airwrap-r02.mp4",
+      "url": "https://www.dyson.com/content/dam/dyson/video/adm-video/newsroom/march-2022/1905_DYS_308c_HowTo_TexturedBlowOut_16x9_HD_UK_CLEAN_MASTER.mp4",
+      "title": "How To: Textured Blow Out — Dyson Airwrap multi-styler (2022 styling campaign, HD master)",
+      "channel": "dyson.com official DAM (content/dam/dyson/video)",
+      "duration_sec": 173.0,
+      "size_bytes": 113208627,
+      "resolution": "1920x1080",
+      "type": "styling how-to demo"
+    },
+    {
+      "file": "raw/dyson-airwrap-r03.mp4",
+      "url": "https://www.dyson.com/content/dam/dyson/video/adm-video/newsroom/march-2022/308c.mp4",
+      "title": "Dyson Airwrap multi-styler — styling how-to master reel (308c campaign)",
+      "channel": "dyson.com official DAM (content/dam/dyson/video)",
+      "duration_sec": 222.12,
+      "size_bytes": 286840606,
+      "resolution": "1920x1080",
+      "type": "styling how-to demo (long-form)"
+    },
+    {
+      "file": "raw/dyson-airwrap-r04.mp4",
+      "url": "https://www.dyson.com/content/dam/dyson/video/inline/products/haircare/590h/Web_590H_T1T2_PDP_Hero_Module_Below_Fold_Narrative.mp4",
+      "title": "Dyson Airwrap i.d. (590H) — PDP hero narrative",
+      "channel": "dyson.com official DAM (content/dam/dyson/video)",
+      "duration_sec": 6.0,
+      "size_bytes": 9889098,
+      "resolution": "1920x1080",
+      "type": "product hero B-roll"
+    },
+    {
+      "file": "raw/dyson-airwrap-r05.mp4",
+      "url": "https://www.dyson.com/content/dam/dyson/video/inline/products/haircare/590h/Web_PDP_590H_MyDyson.mp4",
+      "title": "Dyson Airwrap i.d. (590H) — MyDyson app connectivity feature",
+      "channel": "dyson.com official DAM (content/dam/dyson/video)",
+      "duration_sec": 20.72,
+      "size_bytes": 36608770,
+      "resolution": "1920x1080",
+      "type": "feature demo"
+    },
+    {
+      "file": "raw/dyson-airwrap-r06.mp4",
+      "url": "https://www.dyson.com/content/dam/dyson/video/inline/products/haircare/airwrapid/pdp/Styling_Guides_Banner_16x9.mp4",
+      "title": "Dyson Airwrap i.d. — Styling Guides banner",
+      "channel": "dyson.com official DAM (content/dam/dyson/video)",
+      "duration_sec": 11.88,
+      "size_bytes": 8020719,
+      "resolution": "1100x618",
+      "type": "product banner B-roll"
+    },
+    {
+      "file": "raw/dyson-airwrap-r07.mp4",
+      "url": "https://www.dyson.com/content/dam/dyson/video/products/primary/492467-01.mp4",
+      "title": "Dyson Airwrap primary product video (SKU 492467-01)",
+      "channel": "dyson.com official DAM (content/dam/dyson/video)",
+      "duration_sec": 30.0,
+      "size_bytes": 183415823,
+      "resolution": "1920x1080",
+      "type": "product close-up / primary"
+    }
+  ]
+}

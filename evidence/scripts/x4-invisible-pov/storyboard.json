@@ -1,0 +1,79 @@
+[
+  {
+    "sceneId": "s1",
+    "role": "hook",
+    "line": "That drone shot? There's no drone.",
+    "visualBrief": "隐形自拍杆第三人称跟拍画面",
+    "constraints": {
+      "productVisible": false,
+      "preferShotType": ["lifestyle", "wide"],
+      "avoidShotIds": []
+    }
+  },
+  {
+    "sceneId": "s2",
+    "role": "feature",
+    "line": "It records everything in 360, and the selfie stick just disappears.",
+    "visualBrief": "隐形自拍杆效果演示",
+    "constraints": {
+      "productVisible": false,
+      "preferShotType": ["wide", "lifestyle"],
+      "avoidShotIds": []
+    }
+  },
+  {
+    "sceneId": "s3",
+    "role": "feature",
+    "line": "Shoot first, frame later. One clip becomes five different angles.",
+    "visualBrief": "App 内 Reframing 双画面",
+    "constraints": {
+      "productVisible": false,
+      "preferShotType": ["screen", "lifestyle"],
+      "avoidShotIds": []
+    }
+  },
+  {
+    "sceneId": "s4",
+    "role": "feature",
+    "line": "8K quality, body-level stabilization. Runs, jumps, dives — all smooth.",
+    "visualBrief": "运动场景防抖画面（优先无中文烧字/英文烧字素材）",
+    "constraints": {
+      "productVisible": false,
+      "preferShotType": ["lifestyle", "wide"],
+      "avoidShotIds": []
+    }
+  },
+  {
+    "sceneId": "s5",
+    "role": "proof",
+    "line": "On a bike, it tracks you by itself and never lets go.",
+    "visualBrief": "Deep Track 追踪框画面（优先无中文烧字素材）",
+    "constraints": {
+      "productVisible": false,
+      "preferShotType": ["lifestyle", "wide"],
+      "avoidShotIds": []
+    }
+  },
+  {
+    "sceneId": "s6",
+    "role": "price",
+    "line": "$499.99 official.",
+    "visualBrief": "实机 hero 镜头（禁烧字素材）",
+    "constraints": {
+      "productVisible": true,
+      "preferShotType": ["closeup", "medium"],
+      "avoidShotIds": []
+    }
+  },
+  {
+    "sceneId": "s7",
+    "role": "cta",
+    "line": "If you film your adventures solo, this is the one.",
+    "visualBrief": "发布影片收尾镜头",
+    "constraints": {
+      "productVisible": false,
+      "preferShotType": ["graphic", "wide"],
+      "avoidShotIds": []
+    }
+  }
+]

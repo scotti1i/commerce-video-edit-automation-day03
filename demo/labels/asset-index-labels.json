@@ -1,0 +1,84 @@
+{
+  "_note": "预置标注：demo 跳过 Agent 逐镜看图标注（真实流程该步是 Agent 对每镜 3 帧证据图逐张写 labels），此处按合成素材的已知内容直接给定。run-demo.mjs 会把这些 labels/usableRange 合并进 ingest 生成的 asset-index.json（骨架 labels=null）。",
+  "annotator": "preset:demo",
+  "shots": {
+    "demo-aurora-s01": {
+      "labels": {
+        "content": "深海军蓝渐变 + 极光辉光背景下的保温杯轮廓竖版特写，杯体带高光条与磁吸杯盖",
+        "productVisible": true,
+        "shotType": "closeup",
+        "motion": "static",
+        "sceneTags": ["tumbler", "hero", "glow", "aurora"],
+        "quality": "good",
+        "hasBurnedText": false,
+        "hasSpeech": false
+      },
+      "usableRange": [0.3, 5.7]
+    },
+    "demo-aurora-s02": {
+      "labels": {
+        "content": "冷灰暗调背景下的保温杯，上方三条上升波浪线示意热气逸散（普通杯保温差的痛点感）",
+        "productVisible": true,
+        "shotType": "medium",
+        "motion": "static",
+        "sceneTags": ["tumbler", "cold-tone", "heat-loss", "pain"],
+        "quality": "good",
+        "hasBurnedText": false,
+        "hasSpeech": false
+      },
+      "usableRange": [0.3, 5.7]
+    },
+    "demo-aurora-s03": {
+      "labels": {
+        "content": "横版双层真空剖面示意图：两圈同心杯壁轮廓 + 中间真空间隙刻度，底部烧字『双层真空·12H恒温』",
+        "productVisible": true,
+        "shotType": "graphic",
+        "motion": "static",
+        "sceneTags": ["cutaway", "vacuum", "diagram", "spec-card"],
+        "quality": "good",
+        "hasBurnedText": true,
+        "hasSpeech": false
+      },
+      "usableRange": [0.3, 5.7]
+    },
+    "demo-aurora-s04": {
+      "labels": {
+        "content": "保温杯顶部磁吸杯盖特写 + 一条弧线箭头指引开合动作，蓝色调",
+        "productVisible": true,
+        "shotType": "closeup",
+        "motion": "static",
+        "sceneTags": ["lid", "magnetic", "closeup"],
+        "quality": "good",
+        "hasBurnedText": false,
+        "hasSpeech": false
+      },
+      "usableRange": [0.3, 5.7]
+    },
+    "demo-aurora-s05": {
+      "labels": {
+        "content": "冷蓝冰水场景下的保温杯，杯壁旁四颗水珠圆点被斜杠划掉，示意外壁零结露",
+        "productVisible": true,
+        "shotType": "medium",
+        "motion": "static",
+        "sceneTags": ["cold-water", "no-condensation", "proof"],
+        "quality": "good",
+        "hasBurnedText": false,
+        "hasSpeech": false
+      },
+      "usableRange": [0.3, 5.7]
+    },
+    "demo-aurora-s06": {
+      "labels": {
+        "content": "极光辉光背景下的保温杯，下方三个渐隐的向下箭头，收尾指引看下方链接",
+        "productVisible": true,
+        "shotType": "medium",
+        "motion": "static",
+        "sceneTags": ["tumbler", "glow", "chevron", "cta"],
+        "quality": "good",
+        "hasBurnedText": false,
+        "hasSpeech": false
+      },
+      "usableRange": [0.3, 5.7]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "sceneId": "s1",
+    "role": "hook",
+    "line": "保温杯我买过五个，就这一个我一直没换。",
+    "visualBrief": "杯体轮廓 + 辉光开场的产品动态特写",
+    "constraints": {
+      "productVisible": true,
+      "preferShotType": ["closeup"],
+      "avoidShotIds": []
+    }
+  },
+  {
+    "sceneId": "s2",
+    "role": "pain",
+    "line": "普通杯子早上灌的热水，到中午就只剩温吞了。",
+    "visualBrief": "冷色暗调场景，暗示热量流失",
+    "constraints": {
+      "productVisible": true,
+      "preferShotType": ["medium"],
+      "avoidShotIds": []
+    }
+  },
+  {
+    "sceneId": "s3",
+    "role": "feature",
+    "line": "它是双层真空隔热，热水焖一整天，杯壁还烫手。",
+    "visualBrief": "双层真空剖面结构示意（参数字卡）",
+    "constraints": {
+      "productVisible": true,
+      "preferShotType": ["graphic"],
+      "avoidShotIds": []
+    }
+  },
+  {
+    "sceneId": "s4",
+    "role": "feature",
+    "line": "杯盖是磁吸的，单手一按就开，倒水也不洒。",
+    "visualBrief": "杯盖单手开合特写",
+    "constraints": {
+      "productVisible": true,
+      "preferShotType": ["closeup"],
+      "avoidShotIds": []
+    }
+  },
+  {
+    "sceneId": "s5",
+    "role": "proof",
+    "line": "我装了一整杯冰水，放六个小时，外壁一滴水都没渗。",
+    "visualBrief": "冰水场景，杯壁零结露",
+    "constraints": {
+      "productVisible": true,
+      "preferShotType": ["medium"],
+      "avoidShotIds": []
+    }
+  },
+  {
+    "sceneId": "s6",
+    "role": "cta",
+    "line": "想找个能陪你很久的杯子，链接我放在下面了。",
+    "visualBrief": "辉光收尾 + 向下指引",
+    "constraints": {
+      "productVisible": true,
+      "preferShotType": ["medium"],
+      "avoidShotIds": []
+    }
+  }
+]

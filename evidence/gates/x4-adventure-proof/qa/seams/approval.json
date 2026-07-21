@@ -1,0 +1,8 @@
+{
+  "status": "approved",
+  "reviewedAt": "2026-07-21T16:48:12.714Z",
+  "reviewer": "wave10-x4-adventure-proof",
+  "seamCount": 5,
+  "video": "../../out/x4-adventure-proof/assembly.mp4",
+  "notes": "逐条 Read 5 张 seam 帧(±0.1/0.3/0.5s)。s1→s2 自由潜→风筝冲浪、s2→s3 冲浪→单板碾雪、s3→s4 单板→山地骑行POV、s4→s5 骑行→星轨、s5→s6 星轨→产品hero。全部干净切、竖版 cover 主体居中不裁碎、无黑边、无转场残帧、无中文烧字残留(s2/s3/s4 三镜已换干净镜)。留痕:seam-3 s93 侧 +0.5s 有一条极淡竖线=Insta360 360 拼接缝(源自素材非本剪切,瞬时),seam-5 s6 开场偏暗=hero 从阴影浮现设计,尾帧收于实机清晰定格。判定:干净,approve。"
+}

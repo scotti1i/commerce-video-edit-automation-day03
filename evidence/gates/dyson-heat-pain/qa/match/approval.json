@@ -1,0 +1,49 @@
+{
+  "reviewer": "wave3-gate2",
+  "date": "2026-07-21",
+  "round": 1,
+  "perScene": [
+    {
+      "sceneId": "s1",
+      "verdict": "pass",
+      "note": "hook 反常识钩子。s017 黑卷筒极特写、发丝缠绕吸附、金色端盖清晰，产品动态特写开场，无 logo/包装/静帧、hasBurnedText=false，满足前 3 秒铁律；in/out 0.0-2.4 在 usableRange[0,2.433] 内。"
+    },
+    {
+      "sceneId": "s2",
+      "verdict": "pass",
+      "note": "pain。s078 宽齿梳梳理蓬松毛躁卷发、无产品，帧内发质毛躁未打理，支撑『发尾干得像稻草』的受损前态；湿发候选 s005/s004 已正确排除，s079 因 usableRange 2.07s 过短剔除。"
+    },
+    {
+      "sceneId": "s3",
+      "verdict": "pass",
+      "note": "feature/Coanda。s116 帧内一缕头发被气流带起吸附缠绕到测试架铜卷筒（b 帧发丝悬浮清晰），直接支撑『用气流把头发卷上去，不是靠烫』；CG 候选 s112 与短镜 s175/s108 正确排除。"
+    },
+    {
+      "sceneId": "s4",
+      "verdict": "pass",
+      "note": "feature/温控。visualBrief 允许『机身或 LCD 屏』，s043 手持缓转展示机身+手柄按键、机身干净可辨，on-brief；温控数值由 VO/字幕承载不虚构读数。更贴题的测温探头 s095 因 usableRange 2.03s 远短于 4.7s 台词被正确剔除。"
+    },
+    {
+      "sceneId": "s5",
+      "verdict": "pass",
+      "note": "feature/湿发。s138 帧内湿润深发外显、举 Airwrap 自吹整造型，『湿头发直接上，一步做完』见湿发；in/out 0.0-3.6 在 usableRange[0,3.633] 内。"
+    },
+    {
+      "sceneId": "s6",
+      "verdict": "pass",
+      "note": "proof。s033 转身展示脑后光泽波浪卷（b 帧卷度饱满），支撑『卷度撑到第二天』的成果；无产品符合约束；蓬松撞脸候选 s037 与烧字 app 截屏 s168 正确排除。"
+    },
+    {
+      "sceneId": "s7",
+      "verdict": "pass",
+      "note": "price。s074 粉底棚拍铜机身+卷筒斜向产品硬照、静态、hasBurnedText=false，满足 requireNoBurnedText 与『产品全貌静展』；含手部动作的 s159/s091 正确排除。"
+    },
+    {
+      "sceneId": "s8",
+      "verdict": "pass",
+      "note": "cta 收尾。s044 手持宽齿梳嘴 Airwrap 颈后造型后侧身摆姿，产品与被造型头发同框，承接『这钱是花给头发的』；in/out 3.3-8.6 取后段成型收束、在 usableRange[0,8.633] 内。"
+    }
+  ],
+  "conclusion": "pass",
+  "notes": "逐镜复核 qa/match/<sceneId>.jpg 及各选中 shot 的 3 张 index/frames。硬约束全部通过：8 镜均为独立 shot 无复用故非相邻自动成立；全部 quality=good；hook(s017)/price(s074) 均 hasBurnedText=false；每镜 in/out 落在各自 usableRange 内。无 shotId:null 缺口需复核。语义支撑：s3 见气流带发、s5 见湿发、s7 见干净产品、s4 见机身，均撑住台词。唯一软提示（不构成驳回）：s6 reason 称与 s2『前后对照』，实为不同模特，带货蒙太奇下不影响观感。"
+}

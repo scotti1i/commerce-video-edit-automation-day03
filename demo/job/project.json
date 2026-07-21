@@ -1,0 +1,51 @@
+{
+  "title": "极光保温杯 Aurora Tumbler · demo",
+  "slug": "demo",
+  "platform": "douyin",
+  "library": "libraries/demo-aurora",
+  "theme": "steel-blueprint",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "sourceVideo": "assets/assembly.mp4",
+  "audioSrc": "data/vo/vo.wav",
+  "outputName": "demo-vertical.mp4",
+  "downloadFolderName": "demo-aurora-tumbler-带货成片",
+  "caption": {
+    "enabled": true,
+    "maxCharsPerLine": 14,
+    "hideDuring": []
+  },
+  "qa": {
+    "sampleTimes": [
+      1,
+      8,
+      16
+    ]
+  },
+  "variants": [
+    {
+      "id": "douyin-vertical",
+      "label": "抖音竖屏",
+      "platform": "douyin",
+      "canvas": {
+        "width": 1080,
+        "height": 1920,
+        "fps": 30
+      },
+      "outputName": "demo-vertical.mp4",
+      "downloadFolderName": "demo-aurora-tumbler-douyin-vertical",
+      "caption": {
+        "maxCharsPerLine": 14
+      },
+      "render": {
+        "fps": 30,
+        "quality": "standard",
+        "workers": 6,
+        "videoBitrate": "24M"
+      }
+    }
+  ]
+}

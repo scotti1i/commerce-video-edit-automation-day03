@@ -1,0 +1,45 @@
+{
+  "reviewer": "wave10-x4-invisible-pov",
+  "date": "2026-07-22",
+  "round": 3,
+  "lang": "en",
+  "perScene": [
+    {
+      "sceneId": "s1",
+      "verdict": "pass",
+      "note": "hook (EN keep)。s61 海滩狗-女子第三人称跟拍、镜头固定距离滑行=隐形杆『无人机式』观感，坐实 EN 钩子『That drone shot? There's no drone.』；hasBurnedText=false，无任何语言烧字，满足钩子禁烧字+EN 干净取向。Read qa/match/s1.jpg 确认。"
+    },
+    {
+      "sceneId": "s2",
+      "verdict": "pass",
+      "note": "feature (EN keep + 记名限制)。s15 俯拍鱼眼小行星360全景把四周环境一次收全、投影中自拍杆被抹除，支撑『records everything in 360 + selfie stick disappears』。烧字为中文『手势控制/7200万像素全景』，与 EN 冲突，理应换镜；但库内『360/小行星/隐形杆』语义且≥3.524s 的干净候选一个都没有(s78/s90 仅2.23s、s94 仅3.1s 触发缺口，s86 唯一够长但与 hook s61 海滩孪生且相邻)，换无关干净镜=凑数画面(画面红线)。按『无更优候选则保留+openIssues 说明』保留 s15。Read qa/match/s2.jpg 确认。"
+    },
+    {
+      "sceneId": "s3",
+      "verdict": "pass",
+      "note": "feature (EN 换镜 s09→s85)。s85 隐形手持手机置于雪山 360 全景前，手机屏内是重构图后的滑雪竖画、四周为原始 360 场景，App 快剪 UI 为英文(『00:02 Recording』/360 切换/时间轴)，正是 App Reframing 双画面且烧字为英文，满足 EN 烧字语言一致硬规则；替代原 s09 的中文『先拍摄/重构图/再构图』。screen 类型→blur-pad 保留 UI 不裁。Read qa/match/s3.jpg 确认(英文 UI 清晰、无中文)。"
+    },
+    {
+      "sceneId": "s4",
+      "verdict": "pass",
+      "note": "feature (EN 换镜 s05→s82)。原 s05 烧中文『8K超高分辨率』与 EN 冲突；库内≥4.454s 的干净/英文运动镜极缺(s84/s93/s94<门槛，s86 与 hook 孪生)。s82 强烈运动模糊的东京街道高速穿行，干净无烧字，正是『body-level stabilization=all smooth』的教科书演示；speed 0.924 慢放填满 5.119s。cover 保留街道纵深。取舍：『runs/jumps/dives』动作词非字面命中，但本句核心主张『all smooth』被丝滑高速穿行强力坐实，且优先满足 EN 无中文烧字硬规则。Read qa/match/s4.jpg 确认(店招为英文/日文氛围，无中文 promo 字幕)。"
+    },
+    {
+      "sceneId": "s5",
+      "verdict": "pass",
+      "note": "proof (EN 换镜 s41→s73)。原 s41 烧中文『深度追踪 3.0』与 EN 冲突；s73 是同源沙漠红岩公路摩托 Deep Track 素材的干净版——第三人称稳稳锁住骑手(=tracks you, never lets go)、画面里仍保留青色 AI 追踪轮廓(飞鸟线框)作为追踪可视证据，但无中文烧字。fit 人工覆盖 blur-pad：骑手偏画面左侧，cover 会切主体，blur-pad 完整保留骑手+公路+追踪轮廓。speed 0.927 慢放填满 3.308s。Read qa/match/s5.jpg 确认(青色追踪框在，无中文字)。"
+    },
+    {
+      "sceneId": "s6",
+      "verdict": "pass",
+      "note": "price (EN keep)。s01 暗棚产品 hero，鱼眼镜头与机身粒子光效浮现，hasBurnedText=false 满足 price 禁烧字硬约束(纯产品镜无任何语言烧字，EN 复核成立)，窗口[0.6,3.767]避开过暗开头，配价格口播『$499.99 official.』。Read qa/match/s6.jpg 确认。"
+    },
+    {
+      "sceneId": "s7",
+      "verdict": "pass",
+      "note": "cta (EN 换镜 s60→s91)。原 s60 片尾落版字标为『影石 Insta360 · Think bold.』中英混排、含中文『影石』，与 EN 成片并置略割裂；s91 极限第三人称空拍集锦(迪拜滨海高空滑索、直升机悬挂飞越红岩峡谷、翼装跳伞高空跟拍)，hasBurnedText=false 全程无烧字，正是『film your adventures solo』的最强收尾；产品/品牌锚点由前一镜 s6 实机 hero 承接。speed 0.882 慢放添史诗感。Read qa/match/s7.jpg 确认(直升机悬挂红岩峡谷，无烧字)。"
+    }
+  ],
+  "conclusion": "pass",
+  "notes": "EN 重做第3轮 gate2 复核。主控已把 script.md 改写为英文 TikTok 带货稿，storyboard line 逐字同步。逐镜 Read evidence 帧(亲眼)以带货导演视角判『画面是否支撑台词/是否出戏 + 烧字语言是否与 EN 一致』。按 pacing-commerce.md『EN 烧字语言一致』硬规则重择优 4 镜：s3 s09→s85(中文→英文 App UI)、s4 s05→s82(中文8K字→干净东京丝滑)、s5 s41→s73(中文深度追踪字→同源无字版保留青色追踪框)、s7 s60→s91(中英混排落版→干净空拍集锦)。保留 3 镜：s1(s61)/s6(s01) 本就无烧字满足 hook/price 硬约束；s2(s15) 唯一带中文烧字但换镜必然凑数或孪生，按合同『无更优候选则保留+openIssues』记名保留。硬约束抽查全过：hook(s1)/price(s6) hasBurnedText=false；无 poor 入选；7 镜全不同、零复用无相邻问题；所有 in/out ⊂ usableRange；无 shotId:null。openIssues 记 s2 中文烧字为唯一残留(库内无合规替代)。"
+}

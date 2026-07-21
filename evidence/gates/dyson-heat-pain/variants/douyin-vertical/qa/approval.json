@@ -1,0 +1,8 @@
+{
+  "status": "frames_approved_playback_pending",
+  "reviewedAt": "2026-07-21T16:45:42.981Z",
+  "reviewer": "wave10-dyson-heat-pain",
+  "frameCount": 5,
+  "fullPlayback": false,
+  "notes": "EN 重做逐帧验收 6 帧全过：hook 两帧(0.6s/1.6s)EN 大字幕词边界断行(I threw out my / curling iron. · For real.)、产品动态开场无 logo；中段(9.5s)so it never crosses / the damage line 断行干净；emph 句(18.7s)价格 $649.99 上主题 accent 暖金色、每条≤1处、\\n 分行 It's $649.99. / Not cheap.；blur-pad 密集段(s7 价格段 18.7s)产品完整无裁切+同源模糊填充无黑边；结尾(23.9s)Your call. 产品与发型同框。全片无中文烧字残留。规格 1080x1920@30 h264+aac48k 立体声 24.45s，failures 空。fullPlayback=false 未整片连播。"
+}

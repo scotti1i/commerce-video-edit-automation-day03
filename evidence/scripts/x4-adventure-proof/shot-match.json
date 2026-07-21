@@ -1,0 +1,82 @@
+[
+  {
+    "sceneId": "s1",
+    "shotId": "insta360-x4-s77",
+    "inSec": 0,
+    "outSec": 4.4,
+    "reason": "hook『怕水/怕冷/长时间户外的先划走』反向劝退开场，需震撼无烧字极限场景。s77 自由潜：红衣潜者贴珊瑚礁墙向深蓝下潜、右后方一条鲨鱼掠过（亲眼 Read s77-a/b/c 确认），把『怕水』顾虑顶到脸上，动态强、色彩高级；hasBurnedText=false 满足 hook 禁烧字铁律，全程运动、非 logo/静帧开场。EN 长钩子 VO 实测 4.655s，usableRange[0,4.4] 取满 0–4.4s（avail 4.4s ≥ 0.87×4.655=4.05 门槛），speed≈0.945 轻微慢放覆盖，仍在 [0.87,1.15]。库内唯一足够长(≥4.05s)的干净水景镜，锁定 hook。",
+    "candidates": [
+      { "shotId": "insta360-x4-s94", "rejected": "黄昏水上风筝冲浪干净，但 usableRange 仅 3.1s 短于长钩子 0.87×4.655=4.05 门槛，补不足；且留给 s2 坐实防水" },
+      { "shotId": "insta360-x4-s79", "rejected": "雪山场景，但 Read s79-a 实为冰攀 crampon POV、b 抽象冰裂缝，非『运动相机怕水』母题，戏剧张力弱于自由潜+鲨鱼" },
+      { "shotId": "insta360-x4-s30", "rejected": "红衣潜者珊瑚下潜够震撼，但烧中文『50米防水/无缝拼接』大字，违 hook 禁烧字铁律且 EN 成片中文烧字冲突" }
+    ],
+    "evidence": "qa/match/s1.jpg"
+  },
+  {
+    "sceneId": "s2",
+    "shotId": "insta360-x4-s94",
+    "inSec": 0,
+    "outSec": 3.1,
+    "reason": "台词『Ten meters waterproof bare. Fifty with the dive case.』是防水卖点。原选 s29（海面举裸机→水下潜水壳）是库内唯一同镜给到裸机+潜水壳两态，但烧大字中文『裸机10米防水』『全隐形潜水壳』（亲眼 Read s29-b/c 确认）——EN 成片里中文 promo 烧字与英文台词/字幕并置观感割裂（节奏规范 EN 附注：中文烧字视同 hasBurnedText 冲突，库里有干净替代即换镜），故换镜。s94 为黄昏水上风筝冲浪/翼装水翼第三人称跟拍（亲眼 Read s94-a/b 确认），主体半身没入海水、浪花四溅、HDR 浓郁色彩，干净无烧字，正面坐实『下水防水』语义。usableRange[0,3.1] 取满（avail 3.1s ≥ 0.87×3.308=2.878 门槛）覆盖 VO 3.308s，speed≈0.937 轻微慢放。缺口留痕：库内唯一干净水下镜 s77 已锁 hook（禁相邻复用），『潜水壳』实机特写仅 s29/s30 两镜且均中文烧字——干净『潜水壳实机』属库存缺口，本句已用干净水景坐实防水主张、不硬凑烧字镜。",
+    "candidates": [
+      { "shotId": "insta360-x4-s29", "rejected": "海面裸机+水下潜水壳两态最贴硬件卖点，但烧中文『裸机10米防水/全隐形潜水壳』大字，与 EN 字幕冲突（EN 中文烧字规避硬规则），换干净镜" },
+      { "shotId": "insta360-x4-s30", "rejected": "红衣潜者贴珊瑚下潜够震撼且给到潜水壳，但烧中文『50米防水/无缝拼接』，同 EN 中文烧字冲突" },
+      { "shotId": "insta360-x4-s77", "rejected": "干净水下自由潜最贴防水，但已用于 hook(s1) 且相邻，禁相邻复用" },
+      { "shotId": "insta360-x4-s59", "rejected": "跳水馆高台翻腾入水干净，但仅 1.833s 远短于 0.87×3.308=2.878 慢放下限，补不足" }
+    ],
+    "evidence": "qa/match/s2.jpg"
+  },
+  {
+    "sceneId": "s3",
+    "shotId": "insta360-x4-s68",
+    "inSec": 0,
+    "outSec": 3.167,
+    "reason": "台词『It starts at minus twenty. Ski season is home turf.』极寒开机+滑雪主场。原选 s02（X4 立于风雪中，烧发光『8K』大字+Insta360 水印，亲眼 Read s02-b 确认）——『8K』虽为语言中立数字非中文，但仍是 promo 烧字图形、与我方 EN 字幕争主体，本轮 EN 重做择优换干净镜。s68 为单板滑雪者冲上阳光雪坡腾跃、扬起大片粉雪（亲眼 Read s68-a/c 干净锐利、蓝天下动态碾雪；s68-b 中段雪雾扬尘属自然运动非缺陷），无烧字、动态利落，正是『滑雪季主场』。quality=usable（源于中段雪雾瞬时过曝）但 a/c 帧画质佳，快节奏 feature 段可接受，已留痕。usableRange[0,3.167] 取满（avail 3.167s ≥ 0.87×3.168=2.756 门槛）覆盖 VO 3.168s，speed≈1.0。妥协说明：『零下二十度照常开机』的产品耐候特写（s67 干净雪雾立机）仅 2.067s、短于慢放下限补不足，故本句以干净滑雪动作坐实『滑雪季主场』，产品在寒中的干净够长特写属库存缺口。",
+    "candidates": [
+      { "shotId": "insta360-x4-s02", "rejected": "风雪立机产品耐候最贴『照常开机』且够长(4.167s)，但烧发光『8K』promo 字与 EN 字幕争主体，EN 重做换干净镜" },
+      { "shotId": "insta360-x4-s67", "rejected": "X4 雪雾立机干净、最贴『零下开机』耐候，但仅 2.067s 短于 0.87×3.168=2.756 慢放下限，补不足" },
+      { "shotId": "insta360-x4-s79", "rejected": "标『雪山』，但 Read s79-a/c 实为冰攀 POV+抽象冰裂缝+冰川绳降，非『滑雪季』母题，坐实力弱" },
+      { "shotId": "insta360-x4-s80", "rejected": "干净单板下滑动作合意，但仅 2.6s < 0.87×3.168=2.756 门槛，短于本句 VO 补不足" }
+    ],
+    "evidence": "qa/match/s3.jpg"
+  },
+  {
+    "sceneId": "s4",
+    "shotId": "insta360-x4-s93",
+    "inSec": 0,
+    "outSec": 4,
+    "reason": "台词『135 minutes on one battery — a full mountain run.』续航撑完一整段山路。原选 s32（海边公路摩托，烧中文『语音控制,解放双手』+00:02 计时 UI，亲眼 Read s32-b 确认）——中文烧字且语义（语音控制）与续航无关，EN 冲突，换镜。s93 为山地自行车把手 POV 穿越海岸绿坡土径、两侧丝滑运动模糊(Motion ND)、远景蓝海（亲眼 Read s93-a/b 确认），连续骑行长镜、干净无烧字，『mountain run(山地骑行)』语义直给最贴。usableRange[0,4.0]，avail 4.0 ≥ VO 3.494s，speed=1.0 无失真，取 0–3.494 源窗。库内最贴『一整段山路』的干净长骑镜。",
+    "candidates": [
+      { "shotId": "insta360-x4-s32", "rejected": "海边公路摩托够长(4.667s)，但烧中文『语音控制,解放双手』且语义与续航无关，EN 中文烧字冲突，换镜" },
+      { "shotId": "insta360-x4-s73", "rejected": "荒漠公路红摩托干净，但 3.067s 且『荒漠公路』非『山路』母题偏移，speed 0.878 也逼近下限" },
+      { "shotId": "insta360-x4-s41", "rejected": "沙漠红岩摩托 POV 4.0s，但烧『深度追踪3.0』+青色追踪框、偏功能演示，与续航无关" }
+    ],
+    "evidence": "qa/match/s4.jpg"
+  },
+  {
+    "sceneId": "s5",
+    "shotId": "insta360-x4-s70",
+    "inSec": 1.0,
+    "outSec": 5.5,
+    "reason": "台词『Bullet time, star trails — the signature shots are built in.』画面要求 Bullet Time 或星轨（二选一）。s70 草地营地上空同心圆星轨延时、前景暖色营地灯光与树影（亲眼 Read s70-b 确认），是典型招牌玩法奇观、视觉冲击强，hasBurnedText=false 干净。usableRange[0,6.767] 取 1.0–5.5s（avail 4.5s ≥ VO 3.586s）落在星轨成形段，speed=1.0、余量充足。库内子弹时间镜(s51/s38)均过短无法覆盖本句，按画面要求取星轨招牌玩法坐实（非硬凑，见候选驳回）。",
+    "candidates": [
+      { "shotId": "insta360-x4-s51", "rejected": "网球子弹时间(数十球空中定格)最贴『bullet time』且干净，但仅 2.5s 且后半已切到女孩骑车，无法覆盖 3.586s VO" },
+      { "shotId": "insta360-x4-s71", "rejected": "林间同心圆星轨干净同母题，但前景纯树影剪影，s70 前景暖色营地灯光收束感更强" },
+      { "shotId": "insta360-x4-s46", "rejected": "营地星轨+中央三脚架能同时点出机身，但 hasBurnedText=true 且仅 2.4s 短于门槛" }
+    ],
+    "evidence": "qa/match/s5.jpg"
+  },
+  {
+    "sceneId": "s6",
+    "shotId": "insta360-x4-s01",
+    "inSec": 0,
+    "outSec": 3.767,
+    "reason": "CTA『$499.99. If you live outdoors, it earns a slot in your bag.』要实机 hero 收尾定格+价格强调。s01 暗色棚拍中 X4 机身与凸起鱼眼镜头从阴影缓缓浮现、粒子光效环绕（亲眼 Read s01-b/c 确认），是库内最高级干净产品 hero，辨识度极高；hasBurnedText=false，收尾干净不与 CTA 字幕/价格 emph 打架。usableRange[0,3.767] 取满（avail 3.767s ≥ 0.87×4.273=3.718 门槛）覆盖 EN CTA 长 VO 4.273s，speed≈0.881 慢放（逼近 0.87 下限但合法，derive 收口后仍 ≥0.87），已留痕。价格 emph『$499.99』落本句字幕。",
+    "candidates": [
+      { "shotId": "insta360-x4-s67", "rejected": "X4 雪雾机身干净 hero 质感，但仅 2.067s 远短于 0.87×4.273=3.718 门槛，撑不住收尾长 VO" },
+      { "shotId": "insta360-x4-s23", "rejected": "保护镜环绕机身够 hero，但烧中文『高级保护镜』+小字，收尾定格应干净、与 CTA 字幕打架" },
+      { "shotId": "insta360-x4-s74", "rejected": "胸带支架产品特写干净，但产品被支架部分遮挡、偏配件展示，不如 s01 纯粹实机 hero，且 2.5s 短" }
+    ],
+    "evidence": "qa/match/s6.jpg"
+  }
+]

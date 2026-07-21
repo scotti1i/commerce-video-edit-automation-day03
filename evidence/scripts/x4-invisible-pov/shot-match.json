@@ -1,0 +1,95 @@
+[
+  {
+    "sceneId": "s1",
+    "shotId": "insta360-x4-s61",
+    "inSec": 0,
+    "outSec": 3.433,
+    "reason": "EN hook『That drone shot? There's no drone.』要一段干净、无烧字的第三人称跟拍。此镜为日落海滩狗背跟拍：镜头稳稳滑行在奔跑女子身后、保持固定距离，正是自拍杆隐形后的『无人机式』跟拍观感；hasBurnedText=false 满足钩子铁律与 EN 无烧字取向；EN 复核保留（英文重做无更优干净候选）。可用 [0,3.433] 覆盖 VO 2.054s（speed=1.0）。",
+    "candidates": [
+      { "shotId": "insta360-x4-s90", "rejected": "红岩峡谷俯拍接红石湖面小艇第三人称跟拍（隐形杆）同样干净无烧字、更像无人机绕拍，但 usableRange 仅 2.233s，短于钩子门槛且够用度不如 s61" },
+      { "shotId": "insta360-x4-s91", "rejected": "极限空拍集锦更戏剧化，但已择为 CTA(s7) 收尾，且更适合结尾『大片感』而非开场 3s 的生活化钩子" }
+    ],
+    "evidence": "qa/match/s1.jpg"
+  },
+  {
+    "sceneId": "s2",
+    "shotId": "insta360-x4-s15",
+    "inSec": 0,
+    "outSec": 4.8,
+    "reason": "台词『It records everything in 360, and the selfie stick just disappears.』——此镜切到俯拍鱼眼『小行星』360 全景（一家人被黄鸭环绕、天空在中心），把四周环境一次全收进画面，小行星投影里自拍杆被完全扭曲抹除、无杆可见，正是『360 全录 + 自拍杆消失』。EN 复核：此镜烧中文『手势控制/7200万像素全景』字，与 EN 内容冲突，理应换镜；但库内『360/小行星/隐形杆』语义且时长≥0.87×4.051=3.524s 的干净候选一个都没有（s78/s90 小行星干净但仅 2.23s、s94 干净第三人称仅 3.1s 均触发缺口，s86 唯一够长的干净镜与钩子 s61 海滩孪生），改用无关干净镜=凑数画面（画面红线）。故按『无更优候选则保留 + openIssues 说明』保留 s15。可用 [0,4.8]⊂[0,5.6] 覆盖 4.051s(speed=1.0)。",
+    "candidates": [
+      { "shotId": "insta360-x4-s78", "rejected": "小行星 tiny-planet 360 变形(红色敞篷跑车)干净无烧字、最贴『360 全录』，但 usableRange 仅 2.233s，远短于 3.524s 慢放下限→缺口，无法用" },
+      { "shotId": "insta360-x4-s94", "rejected": "黄昏水翼第三人称跟拍干净、能坐实『自拍杆消失』的无人机感，但仅 3.1s < 3.524s 慢放下限→缺口" },
+      { "shotId": "insta360-x4-s90", "rejected": "红岩峡谷+湖面小艇隐形杆第三人称干净无烧字，但仅 2.233s→缺口" },
+      { "shotId": "insta360-x4-s86", "rejected": "热带海滩黄昏干净 B-roll 13.6s 够长，但与 hook s61 同为毛伊海滩+夕阳+狗奔跑画面孪生，且 s2 紧邻 s1，相邻孪生更刺眼" }
+    ],
+    "evidence": "qa/match/s2.jpg"
+  },
+  {
+    "sceneId": "s3",
+    "shotId": "insta360-x4-s85",
+    "inSec": 0.8,
+    "outSec": 5.5,
+    "reason": "台词『Shoot first, frame later. One clip becomes five different angles.』对应 App Reframing。EN 换镜：原选 s09 烧中文『先拍摄/重构图/再构图』字，与 EN 内容冲突；改用 s85——隐形手持手机置于雪山 360 全景前，手机屏内是重新构图后的滑雪人物竖画、四周是原始 360 场景，屏内 App 快剪界面为英文(Recording/计时/剪辑控件)，正是『App 内 Reframing 双画面』且烧字为英文，满足 EN 烧字语言一致硬规则。取 [0.8,5.5]（App 手持双画面段）覆盖 VO 4.005s(speed=1.0)，落在 14.367s 可用区间前段。screen 类型 → blur-pad 完整保留 App UI 不裁切。",
+    "candidates": [
+      { "shotId": "insta360-x4-s09", "rejected": "原选镜，时代广场手持手机演示重构图最直接，但烧中文『先拍摄/重构图/再构图』字，与 EN 台词/字幕并置观感割裂(EN 烧字语言冲突)，换 s85" },
+      { "shotId": "insta360-x4-s47", "rejected": "App 播放器『任意比例导出』也贴『出好几个机位』，但为单窗口播放器界面且烧字非英文纯净，s85 的手机『再构图』双画面+英文 UI 更贴 visualBrief" },
+      { "shotId": "insta360-x4-s72", "rejected": "第一人称时代广场手举 iPhone 展示 App 5s，但 App 界面出现晚、占比小，重构图演示不如 s85 直接" }
+    ],
+    "evidence": "qa/match/s3.jpg"
+  },
+  {
+    "sceneId": "s4",
+    "shotId": "insta360-x4-s82",
+    "inSec": 0,
+    "outSec": 4.733,
+    "reason": "台词『8K quality, body-level stabilization. Runs, jumps, dives — all smooth.』核心主张是『机身级防抖=全程丝滑』。EN 换镜：原选 s05 烧中文『8K超高分辨率』字，与 EN 内容冲突；库内时长≥0.87×5.119=4.454s 的干净/英文烧字运动镜极少(s84/s93/s94 均<门槛触发缺口，s86 与钩子孪生)。改用 s82——强烈运动模糊的城市街道高速穿行(东京涩谷风)，干净无烧字，正是『机身级防抖下高速运动仍全程丝滑』的教科书演示；usableRange 4.733s，取满段 speed=round(4.733/5.119)=0.924 慢放拉伸(在 [0.87,1.15] 内)填满 5.119s。cover 居中裁切保留街道纵深透视，动感沉浸。",
+    "candidates": [
+      { "shotId": "insta360-x4-s05", "rejected": "原选镜，冰川攀登第三人称+『8K超高分辨率』字最贴题且正向坐实 8K，但烧字为中文，与 EN 内容冲突(EN 烧字语言硬规则)，换镜" },
+      { "shotId": "insta360-x4-s86", "rejected": "热带海滩干净 B-roll 13.6s 够长且含『人物奔跑』贴『Runs』，但与 hook s61 海滩孪生，全片显重复" },
+      { "shotId": "insta360-x4-s84", "rejected": "越野摩托第三人称+英文/数字录制 UI(计时 00:01→00:03)烧字为英文可用，但仅 3.97s<4.454s 慢放下限→缺口，且与 s5(s73) 同为 moto、相邻孪生" },
+      { "shotId": "insta360-x4-s93", "rejected": "山地车把手 POV+Motion ND 丝滑运动模糊干净无烧字最贴『all smooth』，但仅 4.0s<4.454s 慢放下限→缺口，无法填满 5.119s" }
+    ],
+    "evidence": "qa/match/s4.jpg"
+  },
+  {
+    "sceneId": "s5",
+    "shotId": "insta360-x4-s73",
+    "inSec": 0,
+    "outSec": 3.067,
+    "fit": "blur-pad",
+    "reason": "台词『On a bike, it tracks you by itself and never lets go.』对应 Deep Track 自动追踪。EN 换镜：原选 s41 烧中文『深度追踪 3.0』字，与 EN 内容冲突；s73 是同源沙漠红岩公路摩托 Deep Track 素材的干净版——第三人称跟拍稳稳锁住骑手(=『tracks you, never lets go』)、画面里仍保留青色 AI 追踪轮廓(飞鸟/线框)作为追踪可视证据，但无中文烧字，满足 EN 干净取向同时不丢追踪母题。取满段 [0,3.067] speed=round(3.067/3.308)=0.927 慢放拉伸填满 3.308s。fit 人工覆盖 blur-pad：骑手偏画面左侧，cover 居中裁切会切掉主体，blur-pad 完整保留骑手+公路+追踪轮廓构图。",
+    "candidates": [
+      { "shotId": "insta360-x4-s41", "rejected": "原选镜，带青色 AI 追踪框+『深度追踪 3.0』大字最直接坐实自动追踪，但烧字为中文，与 EN 内容冲突；s73 为其同源无中文字版、保留追踪轮廓，换镜" },
+      { "shotId": "insta360-x4-s32", "rejected": "第三人称摩托+『秒变行车记录仪』录制 UI，但无 AI 追踪轮廓、且烧字非英文纯净，非 Deep Track 语义" },
+      { "shotId": "insta360-x4-s94", "rejected": "黄昏水翼第三人称干净跟拍够『跟着你拍』，但非 bike/骑行语境，且无追踪可视元素，弱于 s73" }
+    ],
+    "evidence": "qa/match/s5.jpg"
+  },
+  {
+    "sceneId": "s6",
+    "shotId": "insta360-x4-s01",
+    "inSec": 0.6,
+    "outSec": 3.767,
+    "reason": "价格镜要『实机 hero + 禁烧字』。此镜暗色棚拍中 X4 机身与凸起鱼眼镜头从阴影缓缓浮现、粒子光效环绕，是最高级的产品 hero 特写；hasBurnedText=false 满足 price 禁烧字硬约束(EN 复核仍成立，纯产品镜无任何语言烧字)，产品占画面主体、辨识度高。取 [0.6,3.767] 落在镜头完全显形段，覆盖 VO 2.193s(speed=1.0，实际消费 [0.6,2.793])。",
+    "candidates": [
+      { "shotId": "insta360-x4-s67", "rejected": "X4 雪雾机身特写干净无烧字，但仅 2.067s、逼近 price VO 门槛无余量；s01 更长更 hero" },
+      { "shotId": "insta360-x4-s23", "rejected": "保护镜环绕产品特写够 hero，但 hasBurnedText=true(烧『高级保护镜』中文)，price 段禁烧字且 EN 冲突，直接排除" },
+      { "shotId": "insta360-x4-s74", "rejected": "胸带支架产品特写干净，但产品被支架遮挡、偏配件展示，不如 s01 纯 hero" }
+    ],
+    "evidence": "qa/match/s6.jpg"
+  },
+  {
+    "sceneId": "s7",
+    "shotId": "insta360-x4-s91",
+    "inSec": 0,
+    "outSec": 2.5,
+    "reason": "CTA『If you film your adventures solo, this is the one.』要一段能收束、点燃『一个人也能拍大片』向往的镜头。EN 换镜：原选 s60 为官方发布片尾品牌落版，但字标为『影石 Insta360 · Think bold.』中英混排、含中文『影石』字标，与 EN 成片并置略割裂；改用 s91——极限第三人称空拍集锦(迪拜滨海高空滑索、直升机悬挂飞越红岩峡谷、翼装/跳伞高空跟拍)，戏剧化 3pv、hasBurnedText=false 全程无烧字，正是『solo 拍出的大片感』的最强收尾。取满段 [0,2.5] speed=0.882 慢放(在 [0.87,1.15] 内)填满 2.833s，慢放更添史诗感。产品/品牌锚点由前一镜 s6(实机 hero) 承接，CTA 收在向往画面更抓人。",
+    "candidates": [
+      { "shotId": "insta360-x4-s60", "rejected": "原选镜，官方发布片尾品牌落版是天然收束，但落版字标含中文『影石』(中英混排)，EN 成片观感割裂，换纯英文取向的干净空拍集锦" },
+      { "shotId": "insta360-x4-s66", "rejected": "荧光绿女子红岩拱门举手的胜利感收尾也贴题且干净，但仅 1.233s，远短于 cta 门槛 2.465s→缺口" },
+      { "shotId": "insta360-x4-s86", "rejected": "热带海滩黄昏干净 B-roll 收尾唯美，但与 hook s61 海滩孪生，收尾重复开场削弱记忆点" }
+    ],
+    "evidence": "qa/match/s7.jpg"
+  }
+]

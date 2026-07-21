@@ -1,0 +1,179 @@
+[
+  {
+    "sceneId": "s1",
+    "shotId": "dyson-airwrap-s017",
+    "inSec": 0.0,
+    "outSec": 2.4,
+    "reason": "台词『卷发棒我真的扔了』是反常识钩子，画面要卷筒气流吸附头发瞬间的动态特写。s017 是黑色卷筒极特写，一缕头发正被气流缠绕吸附在卷筒上、金色端盖清晰，三帧连续可见发丝一圈圈卷上的动态过程——2.5s 内即完成产品动态、无 logo/包装/静帧、无烧字，满足前 3 秒铁律。",
+    "candidates": [
+      {
+        "shotId": "dyson-airwrap-s175",
+        "rejected": "同为 Coanda 吸附微距，但纯白底单缕金发、动态张力弱于 s017 卷筒缠绕，且 usableRange 仅 2.0s；更适合做机理演示，留给 s3 备选。"
+      },
+      {
+        "shotId": "dyson-airwrap-s116",
+        "rejected": "测试架暗调实验室镜头，偏『机理演示』而非『把卷发棒扔了』的爽感钩子，且色调与全片偏离；改用于 s3。"
+      },
+      {
+        "shotId": "dyson-airwrap-s112",
+        "rejected": "铜色卷筒被气流漩涡环绕的 CG 演示，非真实头发；钩子要真实产品动态。"
+      }
+    ],
+    "evidence": "qa/match/s1.jpg"
+  },
+  {
+    "sceneId": "s2",
+    "shotId": "dyson-airwrap-s078",
+    "inSec": 0.4,
+    "outSec": 4.3,
+    "reason": "台词讲『天天高温烫，发尾干得像稻草』，画面要造型前受损发质状态。s078 是模特用宽齿梳梳理一头蓬松毛躁卷发的中景，毛躁干枯的发丝纹理最接近『稻草』的受损感，且是无产品的『造型前发质状态』，正对痛点。",
+    "candidates": [
+      {
+        "shotId": "dyson-airwrap-s005",
+        "rejected": "湿润长发分缕梳理的特写，湿≠干，与台词『干得像稻草』的干枯感相反。"
+      },
+      {
+        "shotId": "dyson-airwrap-s004",
+        "rejected": "造型前湿发但顺直光滑，读不出『稻草』受损感。"
+      },
+      {
+        "shotId": "dyson-airwrap-s079",
+        "rejected": "毛躁发束梳理近景语义同样贴题，但 usableRange 仅 2.1s，短于台词 3.9s 预估。"
+      }
+    ],
+    "evidence": "qa/match/s2.jpg"
+  },
+  {
+    "sceneId": "s3",
+    "shotId": "dyson-airwrap-s116",
+    "inSec": 1.4,
+    "outSec": 5.4,
+    "reason": "台词『用气流把头发卷上去，不是靠烫』要 Coanda 卷发过程演示、头发被气流带起。s116 是特写：一缕头发被气流卷吸缠绕在固定于测试架上的铜色卷筒（Coanda 演示），最直接展示『气流把头发卷上去』的机理，6.3s 区间足够裁出 4s。",
+    "candidates": [
+      {
+        "shotId": "dyson-airwrap-s175",
+        "rejected": "Coanda 吸附微距贴切，但 usableRange 仅 2.0s，短于 3.9s 台词。"
+      },
+      {
+        "shotId": "dyson-airwrap-s108",
+        "rejected": "气流卷吸中景，但 usableRange 仅 1.9s 不足。"
+      },
+      {
+        "shotId": "dyson-airwrap-s112",
+        "rejected": "CG 气流漩涡可视化非真实头发，『头发被气流带起』要真实演示。"
+      }
+    ],
+    "evidence": "qa/match/s3.jpg"
+  },
+  {
+    "sceneId": "s4",
+    "shotId": "dyson-airwrap-s043",
+    "inSec": 1.5,
+    "outSec": 6.2,
+    "reason": "台词『机器自己实时测温，温度压在损伤线以下』要机身/LCD 特写。s043 是模特手持 Airwrap 举在胸前缓慢转动展示机身的特写，手柄按键与镍铜机身清晰、7.6s 区间余量足；温控数值由字幕/VO 承载，画面提供干净机身特写不虚构任何温度读数。",
+    "candidates": [
+      {
+        "shotId": "dyson-airwrap-s095",
+        "rejected": "实验室测温探头对准机身的镜头语义最贴『实时测温』，但 usableRange 仅 2.0s，远短于 4.6s 台词，慢放也补不足。"
+      },
+      {
+        "shotId": "dyson-airwrap-s072",
+        "rejected": "同为机身竖握特写，但 s043『缓慢转动展示机身+手柄按键』更完整、时长更长，优先 s043。"
+      },
+      {
+        "shotId": "dyson-airwrap-s173",
+        "rejected": "透明剖面卷筒偏内部结构展示，且 usableRange 仅 2.7s 偏短。"
+      }
+    ],
+    "evidence": "qa/match/s4.jpg"
+  },
+  {
+    "sceneId": "s5",
+    "shotId": "dyson-airwrap-s138",
+    "inSec": 0.0,
+    "outSec": 3.6,
+    "reason": "台词『湿头发直接上，吹干和造型一步做完』要湿发使用演示。s138 是白衣女子举着 Airwrap 对着明显湿润的头发、扶头给自己吹整造型的中景，湿发状态外显、边吹干边造型，正对『湿发一步到位』卖点。",
+    "candidates": [
+      {
+        "shotId": "dyson-airwrap-s045",
+        "rejected": "湿发顺发吹整的宽齿梳特写亦贴题、时长更长（4.3s），但湿发感不如 s138 外显；留作备选。"
+      },
+      {
+        "shotId": "dyson-airwrap-s052",
+        "rejected": "半湿卷发吹干顺滑，湿发状态不如 s138 明确。"
+      },
+      {
+        "shotId": "dyson-airwrap-s139",
+        "rejected": "湿发卷筒造型特写，但 usableRange 仅 1.6s，短于 3.7s 台词。"
+      }
+    ],
+    "evidence": "qa/match/s5.jpg"
+  },
+  {
+    "sceneId": "s6",
+    "shotId": "dyson-airwrap-s033",
+    "inSec": 0.6,
+    "outSec": 5.2,
+    "reason": "台词『定型冷风，卷度撑到第二天』要成型卷度展示。s033 是模特展示做好的光泽深色波浪卷、转身回眸的中景，卷度饱满有光泽、读得出『定型撑住』的成果感；5.3s 区间足够，且质感与 s2 的毛躁痛点镜形成前后对照。",
+    "candidates": [
+      {
+        "shotId": "dyson-airwrap-s037",
+        "rejected": "蓬松丰盈卷发成果同样好，但与 s2(pain) 的毛躁质感撞脸易读成矛盾；s033 光泽波浪更显定型效果。"
+      },
+      {
+        "shotId": "dyson-airwrap-s001",
+        "rejected": "甩发展示卷度绝佳，但 usableRange 仅 2.5s，短于 4.4s 台词。"
+      },
+      {
+        "shotId": "dyson-airwrap-s168",
+        "rejected": "MyDyson app 冷风定型阶段截屏切题 Cold Shot，但为烧字截屏且仅 3.1s，proof 不需强行上屏。"
+      }
+    ],
+    "evidence": "qa/match/s6.jpg"
+  },
+  {
+    "sceneId": "s7",
+    "shotId": "dyson-airwrap-s074",
+    "inSec": 0.0,
+    "outSec": 3.2,
+    "reason": "台词报官方价，画面要产品全貌静展且禁烧字。s074 是粉底棚拍的 Airwrap 铜色机身加卷筒配件斜向产品特写，手指停在机身按键处、纯净无烧字、静态陈列，最适合承接价格口播的产品硬照。 ·fit 人工覆盖 blur-pad：斜构图横屏 hero 被 cover 裁到产品出画（wave5 缝点门禁驳回项），blur-pad 完整呈现产品",
+    "candidates": [
+      {
+        "shotId": "dyson-airwrap-s159",
+        "rejected": "整套收纳盒俯拍更显『全套』，但含手部收纳动作、属过程镜非『静展』。"
+      },
+      {
+        "shotId": "dyson-airwrap-s009",
+        "rejected": "卷筒竖握特写亦干净，但入镜模特后脑，不如 s074 纯产品静展。"
+      },
+      {
+        "shotId": "dyson-airwrap-s091",
+        "rejected": "开盒配件俯拍含伸手拿取动作，非静态陈列。"
+      }
+    ],
+    "evidence": "qa/match/s7.jpg",
+    "fit": "blur-pad"
+  },
+  {
+    "sceneId": "s8",
+    "shotId": "dyson-airwrap-s044",
+    "inSec": 3.3,
+    "outSec": 8.6,
+    "reason": "台词是收尾 CTA『这钱是花给头发的，想清楚再点』，画面要成品发型与产品同框。s044 是模特手持装宽齿梳嘴的 Airwrap 在颈后造型、随后侧身摆姿甩动卷发的中景，产品与被它造型的头发始终同框、8.6s 区间可裁到后段造型收束，承接『产品×头发』的收尾。",
+    "candidates": [
+      {
+        "shotId": "dyson-airwrap-s046",
+        "rejected": "手持产品+成品发+对镜微笑，语义最贴『想清楚再点』的静态收尾，但 usableRange 仅 1.9s，远短于 5.0s 台词。"
+      },
+      {
+        "shotId": "dyson-airwrap-s172",
+        "rejected": "举机身展示+波浪成果的 pan 镜切题，但 usableRange 仅 2.4s 偏短。"
+      },
+      {
+        "shotId": "dyson-airwrap-s021",
+        "rejected": "造型转成品卷发结果，但 usableRange 4.0s 略短于 4.37s 下限，且产品仅前段出现。"
+      }
+    ],
+    "evidence": "qa/match/s8.jpg"
+  }
+]

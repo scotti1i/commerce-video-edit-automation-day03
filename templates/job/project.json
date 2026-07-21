@@ -1,0 +1,50 @@
+{
+  "title": "未命名带货视频",
+  "slug": "new-commerce-video",
+  "platform": "douyin",
+  "library": "libraries/new-commerce-video",
+  "theme": "warm-glass",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "audioSrc": "data/vo/vo.wav",
+  "duration": null,
+  "outputName": "final.mp4",
+  "downloadFolderName": "带货视频成片",
+  "caption": {
+    "enabled": true,
+    "maxCharsPerLine": 18,
+    "hideDuring": []
+  },
+  "qa": {
+    "sampleTimes": [3, 15, 30]
+  },
+  "delivery": {
+    "includeCover": true,
+    "coverFile": "cover/cover.png"
+  },
+  "variants": [
+    {
+      "id": "douyin-vertical",
+      "label": "抖音竖屏",
+      "platform": "douyin",
+      "canvas": { "width": 1080, "height": 1920, "fps": 30 },
+      "outputName": "douyin-vertical.mp4",
+      "downloadFolderName": "带货视频-抖音竖屏",
+      "caption": { "maxCharsPerLine": 18 },
+      "render": { "fps": 30, "quality": "standard", "workers": 8, "videoBitrate": "24M" }
+    },
+    {
+      "id": "youtube-horizontal",
+      "label": "YouTube 横屏",
+      "platform": "youtube",
+      "canvas": { "width": 1920, "height": 1080, "fps": 30 },
+      "outputName": "youtube-horizontal.mp4",
+      "downloadFolderName": "带货视频-YouTube横屏",
+      "caption": { "maxCharsPerLine": 28 },
+      "render": { "fps": 30, "quality": "standard", "workers": 8, "videoBitrate": "24M" }
+    }
+  ]
+}

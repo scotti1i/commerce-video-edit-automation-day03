@@ -1,0 +1,8 @@
+{
+  "status": "frames_approved_playback_pending",
+  "reviewedAt": "2026-07-21T16:56:41.858Z",
+  "reviewer": "wave10-dyson-id-tech",
+  "frameCount": 5,
+  "fullPlayback": false,
+  "notes": "EN重做逐帧验收(10帧): hook1 1.0s 'These waves? Blown,/not burned.' 2行词边界正确; hook2 2.9s 'High-speed airflow/wraps the hair' 干净; blur-pad app 7.9s MyDyson英文UI(Airwrap Co-anda2x/i.d.curl/High Speed/High Heat)无中文烧字残留, 'coaches your very/first curl.' 2行; s4磁吸 9.8-10.9s 'Barrels, brushes,/dryers —'+'all magnetic.' 已从3行拆为≤2行; s5奖项 14.2s 'Allure Best of/Beauty award.' 已拆为≤2行奖名完整; emph 16.7s '$649.99' 暖色accent高亮(每条≤1处,价格优先)其余白字; 结尾 20.9s 'This was built for/you.' 与hook粉底收尾呼应. 规格 1080x1920@30 h264+aac48k立体声 21.72s. 全片英文字幕词边界断行正确无字母散开, 无中文烧字, emph色正确. 未做完整连播(fullPlayback=false), 抽帧覆盖hook/中段/blur-pad/emph/密集段/结尾."
+}

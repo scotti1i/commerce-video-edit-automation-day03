@@ -1,0 +1,94 @@
+[
+  {
+    "sceneId": "s1",
+    "shotId": "dyson-airwrap-s026",
+    "inSec": 0.0,
+    "outSec": 4.0,
+    "reason": "台词『这个波浪卷，是吹出来的』要成型波浪卷特写+产品同框。此镜手持 Airwrap 卷筒贴额前卷发（铜色端盖清晰、动作强）随后放下露出脸颊旁卷好的波浪，正是『产品做出成型波浪卷』的动态面部特写——满足前3秒铁律的产品动态特写开场、非 logo/静帧，burn=false 可进 hook。选段 4.0s 覆盖『卷发动作→波浪成型』完整弧线。",
+    "candidates": [
+      { "shotId": "dyson-airwrap-s170", "rejected": "侧脸玫瑰金卷筒造型→甩出蓬松波浪，很贴题但仅 3.053s，不足预估×0.87 且慢放已超 1.15x" },
+      { "shotId": "dyson-airwrap-s011", "rejected": "卷筒贴发做卷特写但为湿发中段、无成型波浪 reveal，画面不如 s026 完整" },
+      { "shotId": "dyson-airwrap-s019", "rejected": "有 S 形波浪成型但 3.067s 过短，且更偏产品在前的展示" }
+    ],
+    "evidence": "qa/match/s1.jpg"
+  },
+  {
+    "sceneId": "s2",
+    "shotId": "dyson-airwrap-s116",
+    "inSec": 0.5,
+    "outSec": 5.5,
+    "reason": "台词『高速气流贴着卷筒转，头发自己缠上去』要 Coanda 演示。此镜为测试架上铜色卷筒的特写：一缕头发在气流下被吸附、逐帧缠绕上卷筒，正是『头发自己缠上去』的字面呈现，是全库最干净的真实 Coanda 卷吸演示。选段 5.0s 覆盖『头发靠近→被吸附→缠满卷筒』全过程。",
+    "candidates": [
+      { "shotId": "dyson-airwrap-s017", "rejected": "真实头发缠绕卷筒特写但仅 2.433s 过短，慢放补不足" },
+      { "shotId": "dyson-airwrap-s112", "rejected": "是纯黑背景 CG 气流漩涡图形，非真实头发缠绕，说服力弱于实拍 s116" },
+      { "shotId": "dyson-airwrap-s175", "rejected": "微距头发卷入端盖很美但 2.0s 过短" }
+    ],
+    "evidence": "qa/match/s2.jpg"
+  },
+  {
+    "sceneId": "s3",
+    "shotId": "dyson-airwrap-s169",
+    "inSec": 0.0,
+    "outSec": 3.267,
+    "reason": "台词『新款还能连 App，第一次用就有人带着你卷』要 MyDyson App 联动画面。返修：原选 s164[0.6,4.3] 经逐帧实拍核验驳回——从素材抽帧 t=0.6/1.0/1.4/1.8/2.0 全部仍是满屏烧入品牌大卡『airwrap / co-anda 2x / dyson』+ 手持机身模特，MyDyson app 界面 t≈2.5s 才出现，选段前 ~1.9s 是品牌营销字卡而非 App，且满屏品牌大标题会与我们字幕正面打架。改用 s169：开场女模用卷筒卷发尾（造型），~1.3s 硬切到白色大理石台面手机，MyDyson app 显示 Co-anda2x 40mm 卷筒造型倒计时 00:11→00:09（High/High），倒计时逐秒引导正是字面『第一次用就有人带着你卷』，且画面干净无满屏品牌卡。选整段 [0,3.267] 含『造型→App 倒计时』联动弧线；role=feature 允许烧字（此处为手机 app UI 文本，非满屏营销标题）。s169 是全库 clean app 镜里最长的一条（3.267s），撑该句 VO 需 ≤1.15x 慢放（约 4% 时长妥协，合同合法区间内）。",
+    "candidates": [
+      { "shotId": "dyson-airwrap-s164", "rejected": "返修驳回：逐帧实拍核验 t=0.6~2.0 全是满屏烧入品牌大卡『airwrap/co-anda 2x/dyson』，app 界面 t≈2.5s 才出现，选段前 ~1.9s 非 App 画面且满屏品牌标题与字幕打架，reason/evidence 误述了前半段" },
+      { "shotId": "dyson-airwrap-s167", "rejected": "造型+app 计时 00:09（分屏/交切）也贴『带着你卷』且画面干净，但仅 2.933s，比 s169 更短、慢放需求更高" },
+      { "shotId": "dyson-airwrap-s168", "rejected": "造型+app 冷风定型阶段 00:01（分屏）干净贴题，但 3.133s 略短于 s169，且『定型收尾 00:01』不如 s169『倒计时 10→9 引导』贴『第一次用就带着你卷』" },
+      { "shotId": "dyson-airwrap-s165", "rejected": "仅 app 发丝粗细选择、无造型联动，且 1.867s 过短" }
+    ],
+    "evidence": "qa/match/s3.jpg"
+  },
+  {
+    "sceneId": "s4",
+    "shotId": "dyson-airwrap-s155",
+    "inSec": 0.0,
+    "outSec": 4.0,
+    "reason": "台词『卷筒、圆梳、风嘴全是磁吸，一碰就换』要磁吸配件切换特写。此镜为手把卷筒配件对准 Airwrap 机身顶部磁吸接口安装的大特写，铜色磁吸端子/卡口清晰充满画面，暗背景+铜色高光的科技质感契合本条『科技向』定位，直接呈现『一碰就换』的磁吸动作。4.0s 无需慢放。",
+    "candidates": [
+      { "shotId": "dyson-airwrap-s073", "rejected": "亮粉背景磁吸装配+进气滤网圈也很清楚，但 3.067s 偏紧(需 1.13x 慢放)且棚拍不如 s155 的暗场铜色更‘科技’" },
+      { "shotId": "dyson-airwrap-s097", "rejected": "含圆梳顺发+磁吸装配但为 medium 且掺造型冗余，非纯切换特写" },
+      { "shotId": "dyson-airwrap-s137", "rejected": "陈列台拿起机身，是全家福不是磁吸切换动作，更适合 price 段" }
+    ],
+    "evidence": "qa/match/s4.jpg"
+  },
+  {
+    "sceneId": "s5",
+    "shotId": "dyson-airwrap-s171",
+    "inSec": 0.0,
+    "outSec": 6.0,
+    "reason": "台词『拿了 Allure 年度美妆大奖，评委也是这么被圈粉的』要多种发型成品混剪+被圈粉的高级感。此镜是全库唯一真·多模特蒙太奇（红发/卷发/亚裔多位模特），电影感暗调编辑大片质感，模特直视/微笑=『被圈粉』，最贴『多种发型成品混剪』且撑得起奖项级氛围。选段 6.0s 覆盖多模特展示。quality=usable 合法（仅 poor 禁用）。",
+    "candidates": [
+      { "shotId": "dyson-airwrap-s037", "rejected": "单人蓬松卷发偏毛躁 textured，不够‘圈粉’的成品高级感，且非多发型" },
+      { "shotId": "dyson-airwrap-s033", "rejected": "干净波浪背影 reveal 很精致但单一发型，无‘多种’混剪" },
+      { "shotId": "dyson-airwrap-s186", "rejected": "三种发型并排最贴『多种』字面，但仅 1.9s 过短" }
+    ],
+    "evidence": "qa/match/s5.jpg"
+  },
+  {
+    "sceneId": "s6",
+    "shotId": "dyson-airwrap-s091",
+    "inSec": 0.2,
+    "outSec": 3.1,
+    "reason": "台词『官方价六百四十九美元』要产品全家福+禁烧字。此镜俯拍打开的深蓝 dyson 收纳盒，盒内多支铜色卷筒、圆梳、机身整齐排列，一只手拿起机身——干净明亮的产品全家福，最能承载『买到的是整套』的价值感。盒盖『dyson』为机身实体压印非烧入字幕(burn=false)，合规进 price 段。选段 2.9s 落在全套配件展开画面，无需慢放。",
+    "candidates": [
+      { "shotId": "dyson-airwrap-s137", "rejected": "台面全套配件也算全家福但 2.1s 偏紧且以人物讲解为主体，产品清晰度不如 s091 俯拍" },
+      { "shotId": "dyson-airwrap-s098", "rejected": "整套配件桌面但 1.567s 过短、主持人占画面" },
+      { "shotId": "dyson-airwrap-s159", "rejected": "收纳盒开合也是全家福但 burn=true（烧字），price 段禁烧字" }
+    ],
+    "evidence": "qa/match/s6.jpg"
+  },
+  {
+    "sceneId": "s7",
+    "shotId": "dyson-airwrap-s021",
+    "inSec": 0.0,
+    "outSec": 4.0,
+    "reason": "台词『怕高温又放不下卷度的，这就是给你做的』要使用场景收尾+产品定格。此镜完整走『Airwrap 卷筒在头顶造型→垂落螺旋卷成型→正脸自信展示』的弧线，粉底与 hook(s026) 同一视觉体系首尾呼应，产品在用+满意成品收束『这就是给你做的』的情绪。4.0s 覆盖使用→成品定格。",
+    "candidates": [
+      { "shotId": "dyson-airwrap-s044", "rejected": "颈后宽齿梳造型→摆姿，偏中段造型无干净成品定格，收尾不如 s021" },
+      { "shotId": "dyson-airwrap-s046", "rejected": "手持产品微笑定格很贴『产品定格』但仅 1.867s 过短" },
+      { "shotId": "dyson-airwrap-s172", "rejected": "举起产品展示+发尾造型贴题但 2.367s 过短" }
+    ],
+    "evidence": "qa/match/s7.jpg"
+  }
+]
