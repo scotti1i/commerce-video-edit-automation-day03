@@ -1,10 +1,10 @@
 # Commerce Video Edit Automation · 带货视频批量剪辑工厂
 
-> 50 天 50 个 AI 落地应用挑战 · **Day 03**
+> 50 天 50 个 AI 落地应用挑战 · **Day 04**
 
 **一句话定位**：把「一份脚本 + 一堆产品素材」变成一批**逐镜可追溯、逐帧可复核**的竖版带货成片。台词是时间主轴，Agent 逐镜看图匹配画面，脚本做确定性拼装、字幕、贴片卡与多画幅派生。
 
-这一代从 Day 02 的口播成片工厂 [`talking-head-factory-automation-day02`](https://github.com/scotti1i/talking-head-factory-automation-day02) 改造而来：把「一次口播原片 → 精剪」的单源链路，换成「脚本 × 产品素材库 → 逐镜匹配 → 拼装」的多源带货链路。同一套纪律（JSON 是内容真值、不看证据不许 approve、逐帧 QA、批量隔离）延续，工序换成带货的。
+这一代从 Day 03 的口播成片工厂 [`talking-head-factory-automation-day03`](https://github.com/scotti1i/talking-head-factory-automation-day03) 改造而来：把「一次口播原片 → 精剪」的单源链路，换成「脚本 × 产品素材库 → 逐镜匹配 → 拼装」的多源带货链路。同一套纪律（JSON 是内容真值、不看证据不许 approve、逐帧 QA、批量隔离）延续，工序换成带货的。
 
 ```bash
 npm install && npm run demo
