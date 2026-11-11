@@ -21,7 +21,7 @@
 // ============================================================
 import fs from "node:fs";
 import path from "node:path";
-import { parseArgs, projectRoot, readJson, readJsonArray, resolveJob, run } from "./lib.mjs";
+import { ffmpegFilterGraphArgs, parseArgs, projectRoot, readJson, readJsonArray, resolveJob, run } from "./lib.mjs";
 
 // ---- 容差常量 ----
 const CONTINUITY_TOL = 0.001; // 时间线缝隙/重叠容差 1ms(合同规定)
@@ -183,8 +183,7 @@ const ffmpegArgs = [
   "-hide_banner",
   "-y",
   ...inputs,
-  "-filter_complex_script",
-  filterPath,
+  ...ffmpegFilterGraphArgs(filterPath),
   "-map",
   "[outv]",
   ...(hasVo ? ["-map", "[outa]"] : []),

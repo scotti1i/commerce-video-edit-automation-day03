@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { ffprobeJson, parseArgs, readJsonArray, resolveJob, run } from "./lib.mjs";
+import { ffmpegFilterGraphArgs, ffprobeJson, parseArgs, readJsonArray, resolveJob, run } from "./lib.mjs";
 
 const args = parseArgs();
 const jobDir = resolveJob(args.job);
@@ -62,8 +62,7 @@ run("ffmpeg", [
   "-hide_banner",
   "-y",
   ...inputs,
-  "-filter_complex_script",
-  filterPath,
+  ...ffmpegFilterGraphArgs(filterPath),
   "-map",
   "[outv]",
   "-map",

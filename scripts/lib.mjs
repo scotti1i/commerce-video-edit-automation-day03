@@ -110,6 +110,20 @@ export function commandOk(command, args = ["--version"]) {
   };
 }
 
+let ffmpegFilterGraphOption;
+
+export function ffmpegFilterGraphArgs(filterPath) {
+  if (!ffmpegFilterGraphOption) {
+    const { output } = commandOk("ffmpeg", ["-version"]);
+    const version = output.match(/^ffmpeg version n?(\d+)\b/i);
+    // FFmpeg 7 introduced file-backed options, and FFmpeg 9 removed the old flag.
+    ffmpegFilterGraphOption = version && Number(version[1]) < 7
+      ? "-filter_complex_script"
+      : "-/filter_complex";
+  }
+  return [ffmpegFilterGraphOption, filterPath];
+}
+
 export function ffprobeJson(file) {
   const result = run(
     "ffprobe",

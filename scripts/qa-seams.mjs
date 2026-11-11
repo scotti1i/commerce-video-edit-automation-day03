@@ -7,7 +7,9 @@
 // ============================================================
 import fs from "node:fs";
 import path from "node:path";
-import { ffprobeJson, parseArgs, projectRoot, readJson, readJsonArray, resolveJob, run, writeJson } from "./lib.mjs";
+import {
+  ffmpegFilterGraphArgs, ffprobeJson, parseArgs, projectRoot, readJson, readJsonArray, resolveJob, run, writeJson
+} from "./lib.mjs";
 
 const HALF_WINDOW = 0.5; // 缝隙前后各取 0.5s
 const FRAME_COUNT = 6; // 每条 filmstrip 6 帧
@@ -148,8 +150,7 @@ function renderFilmstrip({ seamTime, before, after, index, image }) {
     "error",
     "-y",
     ...inputs,
-    "-filter_complex_script",
-    filterPath,
+    ...ffmpegFilterGraphArgs(filterPath),
     "-map",
     "[row]",
     "-frames:v",
