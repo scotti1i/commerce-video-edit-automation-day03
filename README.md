@@ -12,6 +12,8 @@ npm install && npm run demo
 
 零密钥、默认离线，一条命令产出一条真实可播放的竖版带货成片（合成素材，不含任何品牌资产）。
 
+渲染后可按 [中文成片验收指南](https://sctcamp.com/posts/tiktok-product-video-render-quality-checks) · [English render QA guide](https://sctcamp.com/en/posts/tiktok-product-video-render-quality-checks) 核对成片规格与剪辑缝点。
+
 ---
 
 ## 核心特性
